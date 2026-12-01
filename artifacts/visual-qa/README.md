@@ -1,5 +1,15 @@
 # Visual QA
 
+## About panel and bundled license reader on Hyprland
+
+Official Omarchy ARM64, build `fa1ed481`. An isolated application build used the staged preview resources on a disposable native Hyprland workspace. All six captures are application surfaces. The shipped icon has a dark backing, metadata uses paired labels and values, and the credits scroll inside the panel. The reader opens at the first line. The high-contrast pair shows the configured alternate UI font and stronger borders.
+
+| Appearance | Credits | Ghostty notice |
+| --- | --- | --- |
+| Light · Geist | [About](swift-gtk/progress/59-hyprland-about/light-about.png) | [License reader](swift-gtk/progress/59-hyprland-about/light-reader.png) |
+| Dark · Geist | [About](swift-gtk/progress/59-hyprland-about/dark-about.png) | [License reader](swift-gtk/progress/59-hyprland-about/dark-reader.png) |
+| High contrast · Liberation Serif | [About](swift-gtk/progress/59-hyprland-about/high-contrast-about.png) | [License reader](swift-gtk/progress/59-hyprland-about/high-contrast-reader.png) |
+
 ## Omarchy font controls and right sidebar
 
 On build `ceb6b94f`, the [Appearance controls](swift-gtk/progress/58-omarchy-font-and-rail/hypr-font-fields.png) show both font families at 135% interface scale while the terminal remains at 13 pt. Enabling [jump numbers](swift-gtk/progress/58-omarchy-font-and-rail/hypr-rail-numbers.png) makes each collapsed workspace button ten logical pixels taller than the [unnumbered button](swift-gtk/progress/58-omarchy-font-and-rail/hypr-rail-no-numbers.png). Captured on the official ARM64 Omarchy guest with Hyprland at 2×.
