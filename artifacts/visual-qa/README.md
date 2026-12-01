@@ -1,5 +1,9 @@
 # Visual QA
 
+## Omarchy font controls and right sidebar
+
+On build `ceb6b94f`, the [Appearance controls](swift-gtk/progress/58-omarchy-font-and-rail/hypr-font-fields.png) show both font families at 135% interface scale while the terminal remains at 13 pt. Enabling [jump numbers](swift-gtk/progress/58-omarchy-font-and-rail/hypr-rail-numbers.png) makes each collapsed workspace button ten logical pixels taller than the [unnumbered button](swift-gtk/progress/58-omarchy-font-and-rail/hypr-rail-no-numbers.png). Captured on the official ARM64 Omarchy guest with Hyprland at 2×.
+
 ## Omarchy setup after resizing
 
 On build `0f4a2788`, Hyprland expanded the [sidebar page](swift-gtk/progress/56-omarchy-tour-sizing/sidebar.png) to 471 logical pixels, exposing both switches above the footer. The [agent setup](swift-gtk/progress/56-omarchy-tour-sizing/agents.png) and [final shortcuts](swift-gtk/progress/56-omarchy-tour-sizing/ready.png) pages reached 605 logical pixels. The [General page](swift-gtk/progress/56-omarchy-tour-sizing/settings.png) shows the welcome-tour button using the app’s dark colors with the guest’s light GTK controls. Captured from the official ARM64 Omarchy guest at 2× scale.
@@ -1461,3 +1465,7 @@ The older `fed33ff` images below remain historical evidence.
 - Next correction: complete focus routing, lifecycle stress coverage,
   accessibility metadata, and a native Wayland full-window capture when the
   portal consent prompt can be accepted.
+
+### About panel on Omarchy
+
+[Installed About panel](swift-gtk/progress/57-omarchy-about/about.png), 404 × 502, official Omarchy with private headless Sway, build `68386ee2`. The crop contains the staged icon, app identity and bundled credit buttons. The pinned macOS `AboutWindowView.swift` uses a fixed credits viewport; the GTK panel scrolls the credit list together with the heading. Hyprland visual comparison remains pending.
