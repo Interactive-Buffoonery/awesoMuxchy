@@ -1,5 +1,11 @@
 # Visual QA
 
+## Omarchy workspace title and pane preview
+
+The [Hyprland split window](swift-gtk/progress/54-omarchy-workspace-preview/chrome-left.png) shows the workspace title, pane headers and focused edge on the ARM64 Omarchy guest. Double-clicking the workspace title and pressing Return saved the new name.
+
+The [left sidebar preview](swift-gtk/progress/54-omarchy-workspace-preview/preview-left.png) and [right sidebar preview](swift-gtk/progress/54-omarchy-workspace-preview/preview-right.png) were captured in an isolated Sway session on the same guest. Both show a synthetic workspace with two idle shells. Up and Down moved through pane rows, Space and Return focused the selected terminal, and hiding the preview returned focus to its disclosure. Matched macOS captures and the equivalent Hyprland keyboard run are pending.
+
 ## Omarchy sidebar and split panes, November 30
 
 Captured on the official ARM64 Omarchy VM with Hyprland, at 1256 × 670 logical points and 2× scale, using the per-app Mesa software renderer. Both images show a disposable workspace with two interactive terminal panes. The captures include the application window only.
