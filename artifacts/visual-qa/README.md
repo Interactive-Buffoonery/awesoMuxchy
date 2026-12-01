@@ -1,5 +1,17 @@
 # Visual QA
 
+## Omarchy sidebar and split panes, November 30
+
+Captured on the official ARM64 Omarchy VM with Hyprland, at 1256 × 670 logical points and 2× scale, using the per-app Mesa software renderer. Both images show a disposable workspace with two interactive terminal panes. The captures include the application window only.
+
+| State | Omarchy capture | Observed behavior |
+| --- | --- | --- |
+| Expanded | [296-point sidebar](swift-gtk/progress/53-omarchy-sidebar-splits/expanded.png) | The brand column follows the sidebar divider. Both panes have a title and close control. |
+| Compact | [60-point sidebar](swift-gtk/progress/53-omarchy-sidebar-splits/compact.png) | The selected terminal tile and its outline fit inside the rail. Both panes retain their positions relative to the divider. |
+
+The [macOS split-header example at the current pin](https://github.com/Interactive-Buffoonery/awesomux/blob/36443a1/docs/images/pane-headers/after.jpg) shows the reference header height, warm focus accent, and separation between title and terminal contents. Its right pane is a document. The Linux captures exercise two terminals. The reference places the workspace title near the leading edge of the content, while GTK still centers it. The comparison does not establish matched-frame or document-pane parity.
+
+
 ## 2026-09-05 — current macOS baseline and titlebar/sidebar correction
 
 The comparison now pins macOS **`2fd33a0`** (2026-09-05 remote `main`), with a
