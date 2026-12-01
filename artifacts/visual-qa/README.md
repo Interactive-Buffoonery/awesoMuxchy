@@ -1,5 +1,16 @@
 # Visual QA
 
+## Omarchy appearance effects
+
+The same disposable workspace on ARM64 Omarchy, Hyprland 0.57.2 at 2×, build `412fa245`. The shell background is `#123456` throughout.
+
+| Settings | Captured detail |
+| --- | --- |
+| [Effects off](swift-gtk/progress/60-omarchy-effects/hypr-effects-off.png) | Solid terminal background and a flat focus edge. |
+| [CRT and glow on](swift-gtk/progress/60-omarchy-effects/hypr-effects-on.png) | Scanlines alternate every two logical pixels. A violet glow follows the focus edge. |
+| [High contrast](swift-gtk/progress/60-omarchy-effects/hypr-effects-hc.png) | Both effects disappear. The selected workspace has a neutral border. |
+| [High contrast with tinted borders](swift-gtk/progress/60-omarchy-effects/hypr-effects-hc-tinted.png) | The selected workspace border uses the mauve accent. |
+
 ## About panel and bundled license reader on Hyprland
 
 Official Omarchy ARM64, build `fa1ed481`. An isolated application build used the staged preview resources on a disposable native Hyprland workspace. All six captures are application surfaces. The shipped icon has a dark backing, metadata uses paired labels and values, and the credits scroll inside the panel. The reader opens at the first line. The high-contrast pair shows the configured alternate UI font and stronger borders.
