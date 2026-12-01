@@ -1,5 +1,21 @@
 # Visual QA
 
+## Relative split and agent attention on Omarchy
+
+Official Omarchy ARM64, Hyprland 0.57.2 at 2×, build `412fa245`. Each capture contains one application surface from a disposable profile. The picker measures 480 × 280 logical pixels and the main window measures 1256 × 670.
+
+| Capture | Observed result |
+| --- | --- |
+| [Relative split picker](swift-gtk/progress/62-hyprland-split-attention/split-picker.png) | Both numbered panes appear as targets while the right pane is selected. |
+| [Split above the inactive left pane](swift-gtk/progress/62-hyprland-split-attention/split-result.png) | The new terminal sits above the left pane and the right pane retains its full height. The focus border and path bar identify the new terminal and the left fixture directory. |
+| [Next Agent Needing Me](swift-gtk/progress/62-hyprland-split-attention/attention-result.png) | Two waiting agents appear in the sidebar. The selected pane shows its pending permission card. |
+
+The session snapshot confirmed pane order, selected pane ID and inherited directory. Two disposable providers requested permission in reverse sidebar order. Activating the palette result selected the oldest request, then the app action selected the other pane. Both providers were still awaiting a decision. A matching macOS screenshot comparison remains pending.
+
+## Diagnostics history and local event filters
+
+Official Omarchy ARM64, native Hyprland, isolated build `4c59066d`. The [CPU history](swift-gtk/progress/61-hyprland-diagnostics/history.png) uses the 15-minute range. [Terminal issues](swift-gtk/progress/61-hyprland-diagnostics/filters.png) shows no matching events after a synthetic malformed runtime event. The pending CPU baseline after remapping, timer and filters are exercised through the GTK accessibility tree. macOS uses Charts and can include detached session daemons. Linux charts only observations from the verified process tree.
+
 ## Omarchy appearance effects
 
 The same disposable workspace on ARM64 Omarchy, Hyprland 0.57.2 at 2×, build `412fa245`. The shell background is `#123456` throughout.
