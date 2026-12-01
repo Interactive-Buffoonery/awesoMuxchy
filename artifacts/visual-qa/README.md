@@ -1,5 +1,17 @@
 # Visual QA
 
+## Move a live pane to a new workspace and return
+
+Both native windows measure 1256 × 670 logical units at 2×, with a 296-unit sidebar, dark Catppuccin terminals and the right pane focused in a 45/55 split. The macOS fixture drove the pinned `36443a1` session store and rendered its production views with Ghostty. The complete GTK app ran on the Omarchy guest’s Hyprland desktop using binary `7f228ee3`. The terminal and workspace names come from each fixture.
+
+| Stage | macOS | Omarchy |
+| --- | --- | --- |
+| Source workspace | [Mac](macos-reference/36443a1/pane-transfer/initial.png) | [Linux](swift-gtk/progress/64-live-pane-transfer/initial.png) |
+| Selected pane in its new workspace | [Mac](macos-reference/36443a1/pane-transfer/promoted.png) | [Linux](swift-gtk/progress/64-live-pane-transfer/promoted.png) |
+| Pane returned to the source | [Mac](macos-reference/36443a1/pane-transfer/returned.png) | [Linux](swift-gtk/progress/64-live-pane-transfer/returned.png) |
+
+The selected sidebar row follows the moved pane and the source split returns to its original position. At the vertical midpoint the terminal area starts at pixel 594 in both captures. The start of the right pane's background differs by one physical pixel. Both focused panes use `#1e1e2e`. The inactive background is `#141420` on macOS and `#14141f` on Omarchy.
+
 ## Two-pane Studio workspace on macOS and Omarchy
 
 Both apps show two local shells in `/tmp` with the right pane focused. All eight windows measure 1256 × 670 logical units, captured at 2×. The sidebar widths are 296 expanded and 60 collapsed. The [macOS fixture](macos-reference/36443a1/two-pane-workspace/README.md) uses the pinned production views. Omarchy runs the complete GTK app from build `1321536c` on Hyprland 0.57.2.
