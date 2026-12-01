@@ -1,5 +1,9 @@
 # Visual QA
 
+## Omarchy setup after resizing
+
+On build `0f4a2788`, Hyprland expanded the [sidebar page](swift-gtk/progress/56-omarchy-tour-sizing/sidebar.png) to 471 logical pixels, exposing both switches above the footer. The [agent setup](swift-gtk/progress/56-omarchy-tour-sizing/agents.png) and [final shortcuts](swift-gtk/progress/56-omarchy-tour-sizing/ready.png) pages reached 605 logical pixels. The [General page](swift-gtk/progress/56-omarchy-tour-sizing/settings.png) shows the welcome-tour button using the app’s dark colors with the guest’s light GTK controls. Captured from the official ARM64 Omarchy guest at 2× scale.
+
 ## Omarchy first launch and terminal, December 1
 
 The official ARM64 guest ran build `b240690e` on Hyprland at 2× scale. The [welcome screen](swift-gtk/progress/55-omarchy-setup-and-terminal/welcome.png) offers to keep the Ghostty background, and the [appearance screen](swift-gtk/progress/55-omarchy-setup-and-terminal/appearance.png) previews the app theme and accent. On the [sidebar step](swift-gtk/progress/55-omarchy-setup-and-terminal/sidebar.png), the fixed footer clips the lower controls at the initial window height.
