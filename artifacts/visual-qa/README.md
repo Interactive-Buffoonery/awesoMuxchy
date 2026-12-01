@@ -1,5 +1,18 @@
 # Visual QA
 
+## Two-pane Studio workspace on macOS and Omarchy
+
+Both apps show two local shells in `/tmp` with the right pane focused. All eight windows measure 1256 × 670 logical units, captured at 2×. The sidebar widths are 296 expanded and 60 collapsed. The [macOS fixture](macos-reference/36443a1/two-pane-workspace/README.md) uses the pinned production views. Omarchy runs the complete GTK app from build `1321536c` on Hyprland 0.57.2.
+
+| Appearance and sidebar | macOS | Omarchy |
+| --- | --- | --- |
+| Dark, expanded | [Mac](macos-reference/36443a1/two-pane-workspace/macos-dark-expanded.png) | [Linux](swift-gtk/progress/63-matched-workspace/omarchy-dark-expanded.png) |
+| Dark, compact | [Mac](macos-reference/36443a1/two-pane-workspace/macos-dark-compact.png) | [Linux](swift-gtk/progress/63-matched-workspace/omarchy-dark-compact.png) |
+| Light, expanded | [Mac](macos-reference/36443a1/two-pane-workspace/macos-light-expanded.png) | [Linux](swift-gtk/progress/63-matched-workspace/omarchy-light-expanded.png) |
+| Light, compact | [Mac](macos-reference/36443a1/two-pane-workspace/macos-light-compact.png) | [Linux](swift-gtk/progress/63-matched-workspace/omarchy-light-compact.png) |
+
+The focused pane edge, split position and terminal background agree at this scale. Both expanded sidebars show the pane count before the path, a persistent close button, and a left-aligned add button 27 logical units high. Its top edge is at y=193 on both platforms. macOS places its window controls before the wordmark. Omarchy places its controls at the opposite end of the titlebar.
+
 ## Relative split and agent attention on Omarchy
 
 Official Omarchy ARM64, Hyprland 0.57.2 at 2×, build `412fa245`. Each capture contains one application surface from a disposable profile. The picker measures 480 × 280 logical pixels and the main window measures 1256 × 670.
@@ -10,7 +23,7 @@ Official Omarchy ARM64, Hyprland 0.57.2 at 2×, build `412fa245`. Each capture c
 | [Split above the inactive left pane](swift-gtk/progress/62-hyprland-split-attention/split-result.png) | The new terminal sits above the left pane and the right pane retains its full height. The focus border and path bar identify the new terminal and the left fixture directory. |
 | [Next Agent Needing Me](swift-gtk/progress/62-hyprland-split-attention/attention-result.png) | Two waiting agents appear in the sidebar. The selected pane shows its pending permission card. |
 
-The session snapshot confirmed pane order, selected pane ID and inherited directory. Two disposable providers requested permission in reverse sidebar order. Activating the palette result selected the oldest request, then the app action selected the other pane. Both providers were still awaiting a decision. A matching macOS screenshot comparison remains pending.
+The session snapshot confirmed pane order, selected pane ID and inherited directory. Two disposable providers requested permission in reverse sidebar order. Activating the palette result selected the oldest request, then the app action selected the other pane. Both providers were still awaiting a decision. On Hyprland, a unique keyboard marker appeared only in the new terminal’s pane-scoped history. Ctrl+Alt+J advanced to the second request on private Sway. On Hyprland the same synthetic chord did not advance selection. A matching macOS screenshot comparison remains pending.
 
 ## Diagnostics history and local event filters
 
