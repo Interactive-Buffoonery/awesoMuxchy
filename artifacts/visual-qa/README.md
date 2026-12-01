@@ -1,5 +1,11 @@
 # Visual QA
 
+## Omarchy first launch and terminal, December 1
+
+The official ARM64 guest ran build `b240690e` on Hyprland at 2× scale. The [welcome screen](swift-gtk/progress/55-omarchy-setup-and-terminal/welcome.png) offers to keep the Ghostty background, and the [appearance screen](swift-gtk/progress/55-omarchy-setup-and-terminal/appearance.png) previews the app theme and accent. On the [sidebar step](swift-gtk/progress/55-omarchy-setup-and-terminal/sidebar.png), the fixed footer clips the lower controls at the initial window height.
+
+The [terminal after setup](swift-gtk/progress/55-omarchy-setup-and-terminal/terminal.png) shows the chosen accent, the expanded sidebar, and a local shell. Each capture contains only the application window from a disposable profile. Matched macOS captures and audible screen-reader testing remain pending.
+
 ## Omarchy workspace title and pane preview
 
 The [Hyprland split window](swift-gtk/progress/54-omarchy-workspace-preview/chrome-left.png) shows the workspace title, pane headers and focused edge on the ARM64 Omarchy guest. Double-clicking the workspace title and pressing Return saved the new name.
