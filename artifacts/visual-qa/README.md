@@ -1,5 +1,16 @@
 # Visual QA
 
+## View Files and open a project document
+
+Both apps open Files beside a single terminal rooted in the fixture directory named Right. The reference uses native macOS at `36443a1`. The Linux app runs on the official Omarchy ARM64 guest in a private Sway session, build `b2f5583b`. The windows measure 1256 × 670 logical units, captured at 2× on macOS and 1× on Omarchy.
+
+| Scenario | macOS reference | Omarchy, private Sway |
+| --- | --- | --- |
+| Browse the terminal’s project | [Project directory](macos-reference/36443a1/view-files/macos-view-files.png) | [Project directory](swift-gtk/progress/65-view-files/omarchy-private-sway-view-files-matched-browser.png) |
+| Open Guide.md | [Document](macos-reference/36443a1/view-files/macos-view-files-document.png) | [Document](swift-gtk/progress/65-view-files/omarchy-private-sway-view-files-matched-right-document.png) |
+
+A separate Omarchy fixture starts with two terminals whose project directories contain different versions of Guide.md. The [right browser](swift-gtk/progress/65-view-files/omarchy-private-sway-view-files.png) opens the [right document](swift-gtk/progress/65-view-files/omarchy-private-sway-view-files-right-document.png), and the [left document](swift-gtk/progress/65-view-files/omarchy-private-sway-view-files-left-document.png) contains the left fixture’s text. Searching for an oversized file shows [the 2 MB open limit](swift-gtk/progress/65-view-files/omarchy-private-sway-view-files-size-limit.png). After the source terminal moves away, the existing Files view shows [No directory](swift-gtk/progress/65-view-files/omarchy-private-sway-view-files-retired.png).
+
 ## Move a live pane to a new workspace and return
 
 Both native windows measure 1256 × 670 logical units at 2×, with a 296-unit sidebar, dark Catppuccin terminals and the right pane focused in a 45/55 split. The macOS fixture drove the pinned `36443a1` session store and rendered its production views with Ghostty. The complete GTK app ran on the Omarchy guest’s Hyprland desktop using binary `7f228ee3`. The terminal and workspace names come from each fixture.
